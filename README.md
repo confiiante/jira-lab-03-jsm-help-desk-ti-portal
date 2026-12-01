@@ -40,7 +40,7 @@ Os registros abaixo demonstram a configuração do projeto, a utilização do po
 
 ### 1. Projeto Help Desk de TI
 
-![Projeto Help Desk](prints/jsmopções.png)
+![Projeto Help Desk](prints/JSMopções.png)
 
 ### 2. Portal do cliente
 
