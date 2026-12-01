@@ -40,31 +40,31 @@ Os registros abaixo demonstram a configuração do projeto, a utilização do po
 
 ### 1. Projeto Help Desk de TI
 
-![Projeto Help Desk](img/projeto-helpdesk.png)
+![Projeto Help Desk](prints/jsmopções.png)
 
 ### 2. Portal do cliente
 
-![Portal do cliente](img/portal-cliente.png)
+![Portal do cliente](prints/portal.png)
 
 ### 3. Tipo de solicitação — Esqueci minha senha
 
-![Tipo de solicitação](img/tipo-solicitacao.png)
+![Tipo de solicitação](prints/portal2.png)
 
 ### 4. Chamados registrados pelo cliente
 
-![Chamados registrados](img/chamados.png)
+![Chamados registrados](prints/redefinirsenha.png)
 
 ### 5. Atendimento dos tickets
 
-![Atendimento dos tickets](img/atendimento.png)
+![Atendimento dos tickets](prints/chamados.png)
 
 ### 6. Comentário público e nota interna
 
-![Comentários e notas internas](img/comentarios.png)
+![Comentários e notas internas](prints/comentários.png)
 
 ### 7. Chamado resolvido
 
-![Chamado resolvido](img/chamado-resolvido.png)
+![Chamado resolvido](prints/resolvido.png)
 
 ## O que aprendi
 
@@ -85,5 +85,3 @@ Os registros abaixo demonstram a configuração do projeto, a utilização do po
 O laboratório foi realizado utilizando o plano **Jira Service Management Free**, sem custos adicionais dentro dos limites do plano.
 
 **Atenção:** não realize upgrade nem aceite períodos de avaliação (trial) de planos pagos durante a execução do laboratório.
-
-Como limpeza opcional, o projeto Help Desk de TI pode ser movido para a lixeira em **Configurações do projeto**.
