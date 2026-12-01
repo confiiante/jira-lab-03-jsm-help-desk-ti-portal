@@ -50,19 +50,15 @@ Os registros abaixo demonstram a configuração do projeto, a utilização do po
 
 ![Tipo de solicitação](prints/portal2.png)
 
-### 4. Chamados registrados pelo cliente
-
-![Chamados registrados](prints/redefinirsenha.png)
-
-### 5. Atendimento dos tickets
+### 4. Atendimento dos tickets
 
 ![Atendimento dos tickets](prints/chamados.png)
 
-### 6. Comentário público e nota interna
+### 5. Comentário público e nota interna
 
 ![Comentários e notas internas](prints/comentários.png)
 
-### 7. Chamado resolvido
+### 6. Chamado resolvido
 
 ![Chamado resolvido](prints/resolvido.png)
 
